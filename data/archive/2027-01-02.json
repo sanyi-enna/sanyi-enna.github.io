@@ -1,0 +1,1783 @@
+{
+  "date": "2027-01-02",
+  "timestamp": "2027-01-02T04:49:43.084101",
+  "github_trending": {
+    "python": [
+      {
+        "name": "OpenBMB/MiniCPM-o",
+        "url": "https://github.com/OpenBMB/MiniCPM-o",
+        "description": "See, listen, and speak while thinking and acting.",
+        "language": "Python",
+        "stars": "Star",
+        "forks": "2231",
+        "stars_today": "362"
+      },
+      {
+        "name": "soxoj/maigret",
+        "url": "https://github.com/soxoj/maigret",
+        "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+        "language": "Python",
+        "stars": "Star",
+        "forks": "3635",
+        "stars_today": "684"
+      },
+      {
+        "name": "unslothai/unsloth",
+        "url": "https://github.com/unslothai/unsloth",
+        "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+        "language": "Python",
+        "stars": "Star",
+        "forks": "8137",
+        "stars_today": "200"
+      },
+      {
+        "name": "huggingface/speech-to-speech",
+        "url": "https://github.com/huggingface/speech-to-speech",
+        "description": "Build voice agents with open-source models",
+        "language": "Python",
+        "stars": "Star",
+        "forks": "1818",
+        "stars_today": "195"
+      },
+      {
+        "name": "NVIDIA/SkillEvaluator",
+        "url": "https://github.com/NVIDIA/SkillEvaluator",
+        "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+        "language": "Python",
+        "stars": "Star",
+        "forks": "528",
+        "stars_today": "177"
+      },
+      {
+        "name": "zhayujie/CowAgent",
+        "url": "https://github.com/zhayujie/CowAgent",
+        "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
+        "language": "Python",
+        "stars": "Star",
+        "forks": "10561",
+        "stars_today": "33"
+      },
+      {
+        "name": "ZhuLinsen/daily_stock_analysis",
+        "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+        "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+        "language": "Python",
+        "stars": "Star",
+        "forks": "60616",
+        "stars_today": "85"
+      },
+      {
+        "name": "stanfordnlp/dspy",
+        "url": "https://github.com/stanfordnlp/dspy",
+        "description": "DSPy: The framework for programming—not prompting—language models",
+        "language": "Python",
+        "stars": "Star",
+        "forks": "3723",
+        "stars_today": "50"
+      },
+      {
+        "name": "opendatalab/MinerU",
+        "url": "https://github.com/opendatalab/MinerU",
+        "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+        "language": "Python",
+        "stars": "Star",
+        "forks": "7313",
+        "stars_today": "614"
+      },
+      {
+        "name": "awarexone/Agentic-Bug-Hunter",
+        "url": "https://github.com/awarexone/Agentic-Bug-Hunter",
+        "description": "AI-powered bug bounty hunting toolkit that works with or without subscription.",
+        "language": "Python",
+        "stars": "Star",
+        "forks": "1176",
+        "stars_today": "19"
+      },
+      {
+        "name": "OpenBMB/VoxCPM",
+        "url": "https://github.com/OpenBMB/VoxCPM",
+        "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+        "language": "Python",
+        "stars": "Star",
+        "forks": "5337",
+        "stars_today": "115"
+      },
+      {
+        "name": "0x0funky/agent-sprite-forge",
+        "url": "https://github.com/0x0funky/agent-sprite-forge",
+        "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
+        "language": "Python",
+        "stars": "Star",
+        "forks": "1356",
+        "stars_today": "884"
+      },
+      {
+        "name": "yushui2022/Moltskin-Browser",
+        "url": "https://github.com/yushui2022/Moltskin-Browser",
+        "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+        "language": "Python",
+        "stars": "Star",
+        "forks": "516",
+        "stars_today": "217"
+      },
+      {
+        "name": "headroomlabs-ai/headroom",
+        "url": "https://github.com/headroomlabs-ai/headroom",
+        "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+        "language": "Python",
+        "stars": "Star",
+        "forks": "6610",
+        "stars_today": "57"
+      },
+      {
+        "name": "HarnessRouter/harnessrouter",
+        "url": "https://github.com/HarnessRouter/harnessrouter",
+        "description": "HarnessRouter Community Edition: the self-hosted, Apache-2.0 edition of the unified interface for agent harnesses. Run Codex, Claude Code, Hermes, PI, DSH, and more through one API, with sessions, streaming, files, cancellation, and failure handling. Implements the Unified Harness Protocol (UHP), an open standard. Your keys, your infrastructure.",
+        "language": "Python",
+        "stars": "Star",
+        "forks": "571",
+        "stars_today": "45"
+      }
+    ],
+    "javascript": [
+      {
+        "name": "DavidHDev/react-bits",
+        "url": "https://github.com/DavidHDev/react-bits",
+        "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+        "language": "JavaScript",
+        "stars": "Star",
+        "forks": "2968",
+        "stars_today": "397"
+      },
+      {
+        "name": "kingcharleslzy-ai/dsh-purge",
+        "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
+        "description": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
+        "language": "JavaScript",
+        "stars": "Star",
+        "forks": "6674",
+        "stars_today": "246"
+      },
+      {
+        "name": "decolua/9router",
+        "url": "https://github.com/decolua/9router",
+        "description": "Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.",
+        "language": "JavaScript",
+        "stars": "Star",
+        "forks": "6614",
+        "stars_today": "38"
+      },
+      {
+        "name": "michael-denyer/pstack-claude",
+        "url": "https://github.com/michael-denyer/pstack-claude",
+        "description": "Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc versions of Poteto's pstack. Rigorous agent workflows with Cursor primitives translated for other harnesses.",
+        "language": "JavaScript",
+        "stars": "Star",
+        "forks": "578",
+        "stars_today": "22"
+      },
+      {
+        "name": "github/awesome-copilot",
+        "url": "https://github.com/github/awesome-copilot",
+        "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
+        "language": "JavaScript",
+        "stars": "Star",
+        "forks": "5695",
+        "stars_today": "29"
+      },
+      {
+        "name": "pmndrs/postprocessing",
+        "url": "https://github.com/pmndrs/postprocessing",
+        "description": "A post processing library for three.js.",
+        "language": "JavaScript",
+        "stars": "Star",
+        "forks": "338",
+        "stars_today": "118"
+      },
+      {
+        "name": "coreyhaines31/marketingskills",
+        "url": "https://github.com/coreyhaines31/marketingskills",
+        "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+        "language": "JavaScript",
+        "stars": "Star",
+        "forks": "10572",
+        "stars_today": "197"
+      },
+      {
+        "name": "truelockmc/streambert",
+        "url": "https://github.com/truelockmc/streambert",
+        "description": "A cross-platform Electron Desktop App to stream and download any Movie, TV Series or Anime in the World. Zero Ads and Tracking",
+        "language": "JavaScript",
+        "stars": "Star",
+        "forks": "781",
+        "stars_today": "23"
+      },
+      {
+        "name": "dgreenheck/ez-tree",
+        "url": "https://github.com/dgreenheck/ez-tree",
+        "description": "Procedural tree generator written with JavaScript and Three.js",
+        "language": "JavaScript",
+        "stars": "Star",
+        "forks": "268",
+        "stars_today": "48"
+      },
+      {
+        "name": "PavelDoGreat/WebGL-Fluid-Simulation",
+        "url": "https://github.com/PavelDoGreat/WebGL-Fluid-Simulation",
+        "description": "Play with fluids in your browser (works even on mobile)",
+        "language": "JavaScript",
+        "stars": "Star",
+        "forks": "1965",
+        "stars_today": "34"
+      },
+      {
+        "name": "DuarteSantos8/openGym",
+        "url": "https://github.com/DuarteSantos8/openGym",
+        "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.",
+        "language": "JavaScript",
+        "stars": "Star",
+        "forks": "3960",
+        "stars_today": "116"
+      },
+      {
+        "name": "gorhill/uBlock",
+        "url": "https://github.com/gorhill/uBlock",
+        "description": "uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean.",
+        "language": "JavaScript",
+        "stars": "Star",
+        "forks": "4519",
+        "stars_today": "33"
+      },
+      {
+        "name": "tt-a1i/archify",
+        "url": "https://github.com/tt-a1i/archify",
+        "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill & MCP server for Claude Code, Codex, Cursor and more.",
+        "language": "JavaScript",
+        "stars": "Star",
+        "forks": "8025",
+        "stars_today": "469"
+      }
+    ],
+    "go": [
+      {
+        "name": "t8y2/motty",
+        "url": "https://github.com/t8y2/motty",
+        "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+        "language": "Go",
+        "stars": "Star",
+        "forks": "636",
+        "stars_today": "124"
+      },
+      {
+        "name": "google/osv-scanner",
+        "url": "https://github.com/google/osv-scanner",
+        "description": "Vulnerability scanner written in Go which uses the data provided byhttps://osv.dev",
+        "language": "Go",
+        "stars": "Star",
+        "forks": "983",
+        "stars_today": "144"
+      },
+      {
+        "name": "hatchet-dev/hatchet",
+        "url": "https://github.com/hatchet-dev/hatchet",
+        "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+        "language": "Go",
+        "stars": "Star",
+        "forks": "624",
+        "stars_today": "309"
+      },
+      {
+        "name": "BaaRai/ARTEX",
+        "url": "https://github.com/BaaRai/ARTEX",
+        "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
+        "language": "Go",
+        "stars": "Star",
+        "forks": "22400",
+        "stars_today": "869"
+      },
+      {
+        "name": "grafana/grafana",
+        "url": "https://github.com/grafana/grafana",
+        "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
+        "language": "Go",
+        "stars": "Star",
+        "forks": "15159",
+        "stars_today": "37"
+      },
+      {
+        "name": "google-gemini/gemini-api-cli",
+        "url": "https://github.com/google-gemini/gemini-api-cli",
+        "description": "An (experimental) CLI for the Gemini API",
+        "language": "Go",
+        "stars": "Star",
+        "forks": "483",
+        "stars_today": "141"
+      },
+      {
+        "name": "superplanehq/superplane",
+        "url": "https://github.com/superplanehq/superplane",
+        "description": "Open source workflow engine for building your software factory.",
+        "language": "Go",
+        "stars": "Star",
+        "forks": "809",
+        "stars_today": "91"
+      },
+      {
+        "name": "GetStream/Agents",
+        "url": "https://github.com/GetStream/Agents",
+        "description": "Quickly build text, voice and video agents. Fast, Go based Agent backend with SDKs for every language. Sensible defaults for search, knowledge, skills, telephony, sandboxes, memory and persistence. Sovereign AI. Take control of your AI.",
+        "language": "Go",
+        "stars": "Star",
+        "forks": "722",
+        "stars_today": "24"
+      },
+      {
+        "name": "SagerNet/sing-box",
+        "url": "https://github.com/SagerNet/sing-box",
+        "description": "The universal proxy platform",
+        "language": "Go",
+        "stars": "Star",
+        "forks": "5170",
+        "stars_today": "48"
+      },
+      {
+        "name": "Tencent/WeKnora",
+        "url": "https://github.com/Tencent/WeKnora",
+        "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
+        "language": "Go",
+        "stars": "Star",
+        "forks": "5889",
+        "stars_today": "278"
+      },
+      {
+        "name": "TecharoHQ/anubis",
+        "url": "https://github.com/TecharoHQ/anubis",
+        "description": "Weighs the soul of incoming HTTP requests to stop AI crawlers",
+        "language": "Go",
+        "stars": "Star",
+        "forks": "886",
+        "stars_today": "31"
+      },
+      {
+        "name": "evcc-io/evcc",
+        "url": "https://github.com/evcc-io/evcc",
+        "description": "smart charging ☀️🚘",
+        "language": "Go",
+        "stars": "Star",
+        "forks": "1711",
+        "stars_today": "2"
+      },
+      {
+        "name": "runkids/skillshare",
+        "url": "https://github.com/runkids/skillshare",
+        "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.",
+        "language": "Go",
+        "stars": "Star",
+        "forks": "306",
+        "stars_today": "14"
+      },
+      {
+        "name": "shadow1ng/fscan",
+        "url": "https://github.com/shadow1ng/fscan",
+        "description": "一款内网综合扫描工具，方便一键自动化、全方位漏扫扫描。(An intranet comprehensive scanning tool, enabling one-click automated, all-round vulnerability scanning)",
+        "language": "Go",
+        "stars": "Star",
+        "forks": "1990",
+        "stars_today": "21"
+      },
+      {
+        "name": "XTLS/Xray-core",
+        "url": "https://github.com/XTLS/Xray-core",
+        "description": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.",
+        "language": "Go",
+        "stars": "Star",
+        "forks": "6355",
+        "stars_today": "23"
+      },
+      {
+        "name": "prometheus/prometheus",
+        "url": "https://github.com/prometheus/prometheus",
+        "description": "The Prometheus monitoring system and time series database.",
+        "language": "Go",
+        "stars": "Star",
+        "forks": "11264",
+        "stars_today": "43"
+      },
+      {
+        "name": "googleapis/mcp-toolbox",
+        "url": "https://github.com/googleapis/mcp-toolbox",
+        "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
+        "language": "Go",
+        "stars": "Star",
+        "forks": "1886",
+        "stars_today": "7"
+      },
+      {
+        "name": "rcourtman/Pulse",
+        "url": "https://github.com/rcourtman/Pulse",
+        "description": "Real-time monitoring dashboard for Proxmox VE, PBS, Docker, Kubernetes, TrueNAS and vSphere. Self-hosted, with alerts for failed backups, full disks, unhealthy containers and offline nodes.",
+        "language": "Go",
+        "stars": "Star",
+        "forks": "306",
+        "stars_today": "7"
+      },
+      {
+        "name": "egoist/mygo",
+        "url": "https://github.com/egoist/mygo",
+        "description": "Develop desktop apps with native UI or web frontend in Go",
+        "language": "Go",
+        "stars": "Star",
+        "forks": "712",
+        "stars_today": "24"
+      },
+      {
+        "name": "binwiederhier/ntfy",
+        "url": "https://github.com/binwiederhier/ntfy",
+        "description": "Send push notifications to your phone or desktop using PUT/POST",
+        "language": "Go",
+        "stars": "Star",
+        "forks": "1885",
+        "stars_today": "203"
+      }
+    ],
+    "rust": [
+      {
+        "name": "physicsdolphin/nv-uefi-unlocker",
+        "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+        "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+        "language": "Rust",
+        "stars": "Star",
+        "forks": "658",
+        "stars_today": "1,564"
+      },
+      {
+        "name": "AlexsJones/llmfit",
+        "url": "https://github.com/AlexsJones/llmfit",
+        "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+        "language": "Rust",
+        "stars": "Star",
+        "forks": "2816",
+        "stars_today": "45"
+      },
+      {
+        "name": "LadybirdBrowser/ladybird",
+        "url": "https://github.com/LadybirdBrowser/ladybird",
+        "description": "Truly independent web browser",
+        "language": "Rust",
+        "stars": "Star",
+        "forks": "3564",
+        "stars_today": "161"
+      },
+      {
+        "name": "t8y2/dbx",
+        "url": "https://github.com/t8y2/dbx",
+        "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
+        "language": "Rust",
+        "stars": "Star",
+        "forks": "3207",
+        "stars_today": "104"
+      },
+      {
+        "name": "s1dashu/quiet-md",
+        "url": "https://github.com/s1dashu/quiet-md",
+        "description": "Quiet — beautiful, lightweight, high-performance local notes, built in Rust. Made for people and agents to work together. Native Rust + GPUI for macOS, Windows and Linux; your notes are plain files you own, with optional self-hostable sync.",
+        "language": "Rust",
+        "stars": "Star",
+        "forks": "451",
+        "stars_today": "191"
+      },
+      {
+        "name": "dmtrKovalenko/fframes",
+        "url": "https://github.com/dmtrKovalenko/fframes",
+        "description": "programmatic video rendering framework that is actually fast",
+        "language": "Rust",
+        "stars": "Star",
+        "forks": "371",
+        "stars_today": "212"
+      },
+      {
+        "name": "jazzenchen/agent-hud-open",
+        "url": "https://github.com/jazzenchen/agent-hud-open",
+        "description": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
+        "language": "Rust",
+        "stars": "Star",
+        "forks": "261",
+        "stars_today": "166"
+      },
+      {
+        "name": "FortoGraphy/prism-download-manager",
+        "url": "https://github.com/FortoGraphy/prism-download-manager",
+        "description": "Free, open-source IDM alternative for Windows, macOS and Linux, now also for Android and iPhone (beta) — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
+        "language": "Rust",
+        "stars": "Star",
+        "forks": "467",
+        "stars_today": "215"
+      },
+      {
+        "name": "antithesishq/bombadil",
+        "url": "https://github.com/antithesishq/bombadil",
+        "description": "Property-based testing for web and terminal UIs",
+        "language": "Rust",
+        "stars": "Star",
+        "forks": "173",
+        "stars_today": "68"
+      },
+      {
+        "name": "jub0t/Concat",
+        "url": "https://github.com/jub0t/Concat",
+        "description": "The open-source CapCut alternative (with MCP).",
+        "language": "Rust",
+        "stars": "Star",
+        "forks": "3825",
+        "stars_today": "271"
+      },
+      {
+        "name": "kajisho5/ffmpeg-skill",
+        "url": "https://github.com/kajisho5/ffmpeg-skill",
+        "description": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
+        "language": "Rust",
+        "stars": "Star",
+        "forks": "1631",
+        "stars_today": "411"
+      },
+      {
+        "name": "alphaXiv/OpenResearch",
+        "url": "https://github.com/alphaXiv/OpenResearch",
+        "description": "Turn your coding agents into research agents",
+        "language": "Rust",
+        "stars": "Star",
+        "forks": "730",
+        "stars_today": "96"
+      },
+      {
+        "name": "fabio-rovai/open-ontologies",
+        "url": "https://github.com/fabio-rovai/open-ontologies",
+        "description": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.",
+        "language": "Rust",
+        "stars": "Star",
+        "forks": "423",
+        "stars_today": "43"
+      },
+      {
+        "name": "openai/codex",
+        "url": "https://github.com/openai/codex",
+        "description": "Coding agent that runs in your terminal",
+        "language": "Rust",
+        "stars": "Star",
+        "forks": "22360",
+        "stars_today": "143"
+      },
+      {
+        "name": "pbakaus/impeccable",
+        "url": "https://github.com/pbakaus/impeccable",
+        "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+        "language": "Rust",
+        "stars": "Star",
+        "forks": "8302",
+        "stars_today": "440"
+      },
+      {
+        "name": "AprilNEA/OpenLogi",
+        "url": "https://github.com/AprilNEA/OpenLogi",
+        "description": "⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++. No account, no telemetry.",
+        "language": "Rust",
+        "stars": "Star",
+        "forks": "1180",
+        "stars_today": "83"
+      }
+    ],
+    "java": [
+      {
+        "name": "apache/doris",
+        "url": "https://github.com/apache/doris",
+        "description": "Apache Doris is a real-time analytics and hybrid search database for AI agents.",
+        "language": "Java",
+        "stars": "Star",
+        "forks": "4095",
+        "stars_today": "4"
+      },
+      {
+        "name": "yuliskov/SmartTube",
+        "url": "https://github.com/yuliskov/SmartTube",
+        "description": "Browse media content with your own rules on Android TV",
+        "language": "Java",
+        "stars": "Star",
+        "forks": "2490",
+        "stars_today": "32"
+      },
+      {
+        "name": "NationalSecurityAgency/ghidra",
+        "url": "https://github.com/NationalSecurityAgency/ghidra",
+        "description": "Ghidra is a software reverse engineering (SRE) framework",
+        "language": "Java",
+        "stars": "Star",
+        "forks": "12062",
+        "stars_today": "120"
+      },
+      {
+        "name": "freeok/so-novel",
+        "url": "https://github.com/freeok/so-novel",
+        "description": "小说下载｜网文下载 | 网络小说",
+        "language": "Java",
+        "stars": "Star",
+        "forks": "784",
+        "stars_today": "30"
+      },
+      {
+        "name": "termux/termux-app",
+        "url": "https://github.com/termux/termux-app",
+        "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
+        "language": "Java",
+        "stars": "Star",
+        "forks": "8974",
+        "stars_today": "81"
+      },
+      {
+        "name": "TeamNewPipe/NewPipe",
+        "url": "https://github.com/TeamNewPipe/NewPipe",
+        "description": "A libre lightweight streaming front-end for Android.",
+        "language": "Java",
+        "stars": "Star",
+        "forks": "4186",
+        "stars_today": "22"
+      },
+      {
+        "name": "FCL-Team/FoldCraftLauncher",
+        "url": "https://github.com/FCL-Team/FoldCraftLauncher",
+        "description": "Fold Craft Launcher, an Android Minecraft : Java Edition launcher.",
+        "language": "Java",
+        "stars": "Star",
+        "forks": "453",
+        "stars_today": "16"
+      },
+      {
+        "name": "TelegramMessenger/Telegram-Android",
+        "url": "https://github.com/TelegramMessenger/Telegram-Android",
+        "description": "Telegram for Android source",
+        "language": "Java",
+        "stars": "Star",
+        "forks": "11361",
+        "stars_today": "16"
+      },
+      {
+        "name": "AbdurazaaqMohammed/MP-Manager",
+        "url": "https://github.com/AbdurazaaqMohammed/MP-Manager",
+        "description": "Dual pane Android file manager with focus on APKs",
+        "language": "Java",
+        "stars": "Star",
+        "forks": "174",
+        "stars_today": "15"
+      },
+      {
+        "name": "RikkaApps/Shizuku-API",
+        "url": "https://github.com/RikkaApps/Shizuku-API",
+        "description": "The API and the developer guide for Shizuku and Sui.",
+        "language": "Java",
+        "stars": "Star",
+        "forks": "1477",
+        "stars_today": "7"
+      },
+      {
+        "name": "floci-io/floci",
+        "url": "https://github.com/floci-io/floci",
+        "description": "Light, fluffy, and always free - The AWS Local Emulator alternative",
+        "language": "Java",
+        "stars": "Star",
+        "forks": "3725",
+        "stars_today": "10"
+      },
+      {
+        "name": "elastic/elasticsearch",
+        "url": "https://github.com/elastic/elasticsearch",
+        "description": "Free and Open Source, Distributed, RESTful Search Engine",
+        "language": "Java",
+        "stars": "Star",
+        "forks": "26105",
+        "stars_today": "42"
+      },
+      {
+        "name": "google/guava",
+        "url": "https://github.com/google/guava",
+        "description": "Google core libraries for Java",
+        "language": "Java",
+        "stars": "Star",
+        "forks": "11257",
+        "stars_today": "4"
+      },
+      {
+        "name": "iluwatar/java-design-patterns",
+        "url": "https://github.com/iluwatar/java-design-patterns",
+        "description": "Design patterns implemented in Java",
+        "language": "Java",
+        "stars": "Star",
+        "forks": "27248",
+        "stars_today": "4"
+      },
+      {
+        "name": "TheAlgorithms/Java",
+        "url": "https://github.com/TheAlgorithms/Java",
+        "description": "All Algorithms implemented in Java",
+        "language": "Java",
+        "stars": "Star",
+        "forks": "21590",
+        "stars_today": "7"
+      },
+      {
+        "name": "netty/netty",
+        "url": "https://github.com/netty/netty",
+        "description": "Netty project - an event-driven asynchronous network application framework",
+        "language": "Java",
+        "stars": "Star",
+        "forks": "16862",
+        "stars_today": "2"
+      }
+    ],
+    "typescript": [
+      {
+        "name": "firecrawl/firecrawl",
+        "url": "https://github.com/firecrawl/firecrawl",
+        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "language": "TypeScript",
+        "stars": "Star",
+        "forks": "11929",
+        "stars_today": "909"
+      },
+      {
+        "name": "KeygraphHQ/shannon",
+        "url": "https://github.com/KeygraphHQ/shannon",
+        "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+        "language": "TypeScript",
+        "stars": "Star",
+        "forks": "6658",
+        "stars_today": "444"
+      },
+      {
+        "name": "shinyobjectz/raea",
+        "url": "https://github.com/shinyobjectz/raea",
+        "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+        "language": "TypeScript",
+        "stars": "Star",
+        "forks": "737",
+        "stars_today": "1,014"
+      },
+      {
+        "name": "cursor/plugins",
+        "url": "https://github.com/cursor/plugins",
+        "description": "Cursor plugin specification and official plugins",
+        "language": "TypeScript",
+        "stars": "Star",
+        "forks": "3674",
+        "stars_today": "497"
+      },
+      {
+        "name": "Bennettxai/FounderOS",
+        "url": "https://github.com/Bennettxai/FounderOS",
+        "description": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
+        "language": "TypeScript",
+        "stars": "Star",
+        "forks": "797",
+        "stars_today": "197"
+      },
+      {
+        "name": "heygen-com/hyperframes",
+        "url": "https://github.com/heygen-com/hyperframes",
+        "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+        "language": "TypeScript",
+        "stars": "Star",
+        "forks": "11653",
+        "stars_today": "529"
+      },
+      {
+        "name": "paper-design/shaders",
+        "url": "https://github.com/paper-design/shaders",
+        "description": "Zero-dependency canvas shaders that can be installed from npm or designed in Paper",
+        "language": "TypeScript",
+        "stars": "Star",
+        "forks": "211",
+        "stars_today": "17"
+      },
+      {
+        "name": "4gray/iptvnator",
+        "url": "https://github.com/4gray/iptvnator",
+        "description": "📺 Cross-platform IPTV player application with multiple features, such as support of m3u and m3u8 playlists, favorites, TV guide, TV archive/catchup and more.",
+        "language": "TypeScript",
+        "stars": "Star",
+        "forks": "1162",
+        "stars_today": "17"
+      },
+      {
+        "name": "lucide-icons/lucide",
+        "url": "https://github.com/lucide-icons/lucide",
+        "description": "Beautiful & consistent icon toolkit made by the community. Lucide is an open-source icon library that provides 2000+ vector (svg) files for displaying icons and symbols in digital and non-digital projects.",
+        "language": "TypeScript",
+        "stars": "Star",
+        "forks": "1879",
+        "stars_today": "30"
+      },
+      {
+        "name": "Kaos599/Maglev",
+        "url": "https://github.com/Kaos599/Maglev",
+        "description": "Download anything on Android: fastest and free, open-source torrent client, download manager and video downloader in one app. Save YouTube, Instagram Reels and X videos, pause and resume links, auto-fetch subtitles for movies and series, search 50+ sources, auto-download RSS. Ad-free browser, no account. Alternative to 1DM, Seal, BitTorrent, Flud",
+        "language": "TypeScript",
+        "stars": "Star",
+        "forks": "125",
+        "stars_today": "82"
+      },
+      {
+        "name": "koala73/worldmonitor",
+        "url": "https://github.com/koala73/worldmonitor",
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "language": "TypeScript",
+        "stars": "Star",
+        "forks": "14830",
+        "stars_today": "97"
+      },
+      {
+        "name": "ruvnet/ruflo",
+        "url": "https://github.com/ruvnet/ruflo",
+        "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+        "language": "TypeScript",
+        "stars": "Star",
+        "forks": "10098",
+        "stars_today": "113"
+      },
+      {
+        "name": "motiondivision/motion",
+        "url": "https://github.com/motiondivision/motion",
+        "description": "A modern animation library for React and JavaScript",
+        "language": "TypeScript",
+        "stars": "Star",
+        "forks": "1884",
+        "stars_today": "76"
+      },
+      {
+        "name": "iptv-org/iptv",
+        "url": "https://github.com/iptv-org/iptv",
+        "description": "Collection of publicly available IPTV channels from all over the world",
+        "language": "TypeScript",
+        "stars": "Star",
+        "forks": "8871",
+        "stars_today": "186"
+      },
+      {
+        "name": "genspark-ai/genoffice",
+        "url": "https://github.com/genspark-ai/genoffice",
+        "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
+        "language": "TypeScript",
+        "stars": "Star",
+        "forks": "2179",
+        "stars_today": "80"
+      },
+      {
+        "name": "flyhero/antumi",
+        "url": "https://github.com/flyhero/antumi",
+        "description": "多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.",
+        "language": "TypeScript",
+        "stars": "Star",
+        "forks": "241",
+        "stars_today": "22"
+      },
+      {
+        "name": "l0ng-ai/openidea",
+        "url": "https://github.com/l0ng-ai/openidea",
+        "description": "Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux.",
+        "language": "TypeScript",
+        "stars": "Star",
+        "forks": "1860",
+        "stars_today": "95"
+      },
+      {
+        "name": "CherryHQ/cherry-studio",
+        "url": "https://github.com/CherryHQ/cherry-studio",
+        "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+        "language": "TypeScript",
+        "stars": "Star",
+        "forks": "5531",
+        "stars_today": "47"
+      }
+    ]
+  },
+  "hackernews": [
+    {
+      "id": 51155532,
+      "title": "Stewart Brand has died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "score": 178,
+      "author": "loganfrederick",
+      "time": "2027-01-02 02:42:33",
+      "timestamp": 1798857753,
+      "comments": 34,
+      "hn_url": "https://news.ycombinator.com/item?id=51155532"
+    },
+    {
+      "id": 51147014,
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "score": 402,
+      "author": "newswangerd",
+      "time": "2027-01-01 14:12:19",
+      "timestamp": 1798812739,
+      "comments": 357,
+      "hn_url": "https://news.ycombinator.com/item?id=51147014"
+    },
+    {
+      "id": 51154827,
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "score": 110,
+      "author": "simonw",
+      "time": "2027-01-02 01:14:47",
+      "timestamp": 1798852487,
+      "comments": 44,
+      "hn_url": "https://news.ycombinator.com/item?id=51154827"
+    },
+    {
+      "id": 51148915,
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "score": 740,
+      "author": "lasajar",
+      "time": "2027-01-01 17:06:58",
+      "timestamp": 1798823218,
+      "comments": 243,
+      "hn_url": "https://news.ycombinator.com/item?id=51148915"
+    },
+    {
+      "id": 51146566,
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "score": 197,
+      "author": "mattgodbolt",
+      "time": "2027-01-01 13:29:19",
+      "timestamp": 1798810159,
+      "comments": 99,
+      "hn_url": "https://news.ycombinator.com/item?id=51146566"
+    },
+    {
+      "id": 51092557,
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "score": 168,
+      "author": "wondersky",
+      "time": "2026-12-28 19:09:21",
+      "timestamp": 1798484961,
+      "comments": 44,
+      "hn_url": "https://news.ycombinator.com/item?id=51092557"
+    },
+    {
+      "id": 51151577,
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "score": 190,
+      "author": "ChrisArchitect",
+      "time": "2027-01-01 20:14:16",
+      "timestamp": 1798834456,
+      "comments": 61,
+      "hn_url": "https://news.ycombinator.com/item?id=51151577"
+    },
+    {
+      "id": 51146184,
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "score": 940,
+      "author": "michalc",
+      "time": "2027-01-01 12:46:10",
+      "timestamp": 1798807570,
+      "comments": 205,
+      "hn_url": "https://news.ycombinator.com/item?id=51146184"
+    },
+    {
+      "id": 51147917,
+      "title": "What if the bottleneck is software demand, not supply?",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "score": 529,
+      "author": "lokicik",
+      "time": "2027-01-01 15:43:02",
+      "timestamp": 1798818182,
+      "comments": 481,
+      "hn_url": "https://news.ycombinator.com/item?id=51147917"
+    },
+    {
+      "id": 51156201,
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "url": "https://ghost.hack.build",
+      "score": 5,
+      "author": "virgilvox",
+      "time": "2027-01-02 04:13:42",
+      "timestamp": 1798863222,
+      "comments": 1,
+      "hn_url": "https://news.ycombinator.com/item?id=51156201"
+    },
+    {
+      "id": 51152038,
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "score": 178,
+      "author": "freelaptops",
+      "time": "2027-01-01 20:54:03",
+      "timestamp": 1798836843,
+      "comments": 31,
+      "hn_url": "https://news.ycombinator.com/item?id=51152038"
+    },
+    {
+      "id": 51130128,
+      "title": "Turn your Mermaid architecture into claymotion",
+      "url": "https://suvirbhargav.github.io/claymaid/",
+      "score": 53,
+      "author": "suvirb",
+      "time": "2026-12-31 08:43:21",
+      "timestamp": 1798706601,
+      "comments": 7,
+      "hn_url": "https://news.ycombinator.com/item?id=51130128"
+    },
+    {
+      "id": 51155182,
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "url": "https://www.petervijeh.com/projects/iran-strike",
+      "score": 171,
+      "author": "p-s-v",
+      "time": "2027-01-02 01:59:26",
+      "timestamp": 1798855166,
+      "comments": 82,
+      "hn_url": "https://news.ycombinator.com/item?id=51155182"
+    },
+    {
+      "id": 51154626,
+      "title": "OpenAudible has been discontinued",
+      "url": "https://openaudible.org/",
+      "score": 58,
+      "author": "lousando",
+      "time": "2027-01-02 00:52:42",
+      "timestamp": 1798851162,
+      "comments": 28,
+      "hn_url": "https://news.ycombinator.com/item?id=51154626"
+    },
+    {
+      "id": 51146328,
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "score": 465,
+      "author": "DGAP",
+      "time": "2027-01-01 13:04:49",
+      "timestamp": 1798808689,
+      "comments": 950,
+      "hn_url": "https://news.ycombinator.com/item?id=51146328"
+    },
+    {
+      "id": 51153027,
+      "title": "Is there anything left in the dream of cold fusion?",
+      "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+      "score": 81,
+      "author": "bcaulfield",
+      "time": "2027-01-01 22:25:11",
+      "timestamp": 1798842311,
+      "comments": 129,
+      "hn_url": "https://news.ycombinator.com/item?id=51153027"
+    },
+    {
+      "id": 51147905,
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "score": 332,
+      "author": "tjansen",
+      "time": "2027-01-01 15:42:20",
+      "timestamp": 1798818140,
+      "comments": 198,
+      "hn_url": "https://news.ycombinator.com/item?id=51147905"
+    },
+    {
+      "id": 51144935,
+      "title": "Ask HN: What hidden gems did you ship in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51144935",
+      "score": 119,
+      "author": "philbo",
+      "time": "2027-01-01 10:08:26",
+      "timestamp": 1798798106,
+      "comments": 286,
+      "hn_url": "https://news.ycombinator.com/item?id=51144935"
+    },
+    {
+      "id": 51150413,
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "score": 359,
+      "author": "smsm42",
+      "time": "2027-01-01 18:48:35",
+      "timestamp": 1798829315,
+      "comments": 93,
+      "hn_url": "https://news.ycombinator.com/item?id=51150413"
+    },
+    {
+      "id": 51136885,
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "score": 1090,
+      "author": "jasondavies",
+      "time": "2026-12-31 18:35:42",
+      "timestamp": 1798742142,
+      "comments": 265,
+      "hn_url": "https://news.ycombinator.com/item?id=51136885"
+    },
+    {
+      "id": 51148557,
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "score": 282,
+      "author": "ModelForge",
+      "time": "2027-01-01 16:38:30",
+      "timestamp": 1798821510,
+      "comments": 100,
+      "hn_url": "https://news.ycombinator.com/item?id=51148557"
+    },
+    {
+      "id": 51149801,
+      "title": "Ask HN: Print magazines worth supporting?",
+      "url": "https://news.ycombinator.com/item?id=51149801",
+      "score": 98,
+      "author": "hentrep",
+      "time": "2027-01-01 18:06:48",
+      "timestamp": 1798826808,
+      "comments": 151,
+      "hn_url": "https://news.ycombinator.com/item?id=51149801"
+    },
+    {
+      "id": 51152947,
+      "title": "Weirdstuff Warehouse Reopens",
+      "url": "https://weirdstuff.com/",
+      "score": 64,
+      "author": "bananaboy",
+      "time": "2027-01-01 22:17:40",
+      "timestamp": 1798841860,
+      "comments": 20,
+      "hn_url": "https://news.ycombinator.com/item?id=51152947"
+    },
+    {
+      "id": 51148809,
+      "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+      "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+      "score": 71,
+      "author": "titusblair",
+      "time": "2027-01-01 16:58:18",
+      "timestamp": 1798822698,
+      "comments": 7,
+      "hn_url": "https://news.ycombinator.com/item?id=51148809"
+    },
+    {
+      "id": 51153896,
+      "title": "Outperforming Rust's HashMap with 300 Lines of C",
+      "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+      "score": 50,
+      "author": "fredric-cover",
+      "time": "2027-01-01 23:40:58",
+      "timestamp": 1798846858,
+      "comments": 24,
+      "hn_url": "https://news.ycombinator.com/item?id=51153896"
+    },
+    {
+      "id": 51127574,
+      "title": "The largest ever scorpion may be a crustacean",
+      "url": "https://www.sci.news/paleontology/praearcturus-gigas-crustacean-15299.html",
+      "score": 7,
+      "author": "docmechanic",
+      "time": "2026-12-31 02:02:14",
+      "timestamp": 1798682534,
+      "comments": 0,
+      "hn_url": "https://news.ycombinator.com/item?id=51127574"
+    },
+    {
+      "id": 51148415,
+      "title": "6K Monitors",
+      "url": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
+      "score": 79,
+      "author": "edward",
+      "time": "2027-01-01 16:26:24",
+      "timestamp": 1798820784,
+      "comments": 112,
+      "hn_url": "https://news.ycombinator.com/item?id=51148415"
+    },
+    {
+      "id": 51148479,
+      "title": "Chongqing on Cyberpunk 35mm",
+      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+      "score": 216,
+      "author": "zdw",
+      "time": "2027-01-01 16:32:13",
+      "timestamp": 1798821133,
+      "comments": 57,
+      "hn_url": "https://news.ycombinator.com/item?id=51148479"
+    },
+    {
+      "id": 51111830,
+      "title": "The Bell: A Muon Detecting Christmas Ornament",
+      "url": "https://github.com/idlehandsdev/the-bell",
+      "score": 152,
+      "author": "mottiden",
+      "time": "2026-12-29 23:25:45",
+      "timestamp": 1798586745,
+      "comments": 19,
+      "hn_url": "https://news.ycombinator.com/item?id=51111830"
+    }
+  ],
+  "rss_feeds": [
+    {
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch",
+      "published": "2027-01-01 18:00:00",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you...",
+      "author": "Aisha Malik"
+    },
+    {
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+      "source": "TechCrunch",
+      "published": "2027-01-01 17:00:00",
+      "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+      "author": "Kirsten Korosec"
+    },
+    {
+      "title": "The government squeezes in one more startup stake before 2027",
+      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+      "source": "TechCrunch",
+      "published": "2027-01-01 00:27:13",
+      "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+      "author": "Connie Loizos"
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch",
+      "published": "2026-12-31 19:27:58",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "author": "Connie Loizos"
+    },
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch",
+      "published": "2026-12-31 18:30:00",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "author": "TechCrunch Staff"
+    },
+    {
+      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+      "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+      "source": "TechCrunch",
+      "published": "2026-12-31 18:13:23",
+      "summary": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+      "author": "Connie Loizos"
+    },
+    {
+      "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+      "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+      "source": "TechCrunch",
+      "published": "2026-12-31 16:10:00",
+      "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+      "author": "Tim De Chant"
+    },
+    {
+      "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+      "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+      "source": "TechCrunch",
+      "published": "2026-12-31 16:00:00",
+      "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+      "author": "Jagmeet Singh"
+    },
+    {
+      "title": "Is Kalshi stacked against the little guy?",
+      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+      "source": "TechCrunch",
+      "published": "2026-12-30 18:49:46",
+      "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+      "author": "Connie Loizos"
+    },
+    {
+      "title": "The worst hacks, breaches, and cyberattacks of 2026",
+      "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+      "source": "TechCrunch",
+      "published": "2026-12-30 17:05:00",
+      "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
+      "author": "Zack Whittaker"
+    },
+    {
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge",
+      "published": "2027-01-01 21:08:31",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a da...",
+      "author": "Sean Hollister"
+    },
+    {
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "source": "The Verge",
+      "published": "2027-01-01 18:03:32",
+      "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro mod...",
+      "author": "Emma Roth"
+    },
+    {
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge",
+      "published": "2027-01-01 16:56:47",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that ...",
+      "author": "Emma Roth"
+    },
+    {
+      "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+      "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+      "source": "The Verge",
+      "published": "2027-01-01 14:00:00",
+      "summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from ...",
+      "author": "Emma Roth"
+    },
+    {
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge",
+      "published": "2027-01-01 13:00:00",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include ...",
+      "author": "Hayden Field"
+    },
+    {
+      "title": "What to expect at CES 2027",
+      "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+      "source": "The Verge",
+      "published": "2027-01-01 13:00:00",
+      "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the...",
+      "author": "Dominic Preston"
+    },
+    {
+      "title": "What made California storms bad enough to postpone the Rose Parade",
+      "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+      "source": "The Verge",
+      "published": "2026-12-31 19:24:54",
+      "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentiall...",
+      "author": "Justine Calma"
+    },
+    {
+      "title": "2026: a year in art on The Verge",
+      "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+      "source": "The Verge",
+      "published": "2026-12-31 13:00:00",
+      "summary": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across T...",
+      "author": "Verge Staff"
+    },
+    {
+      "title": "2026’s biggest power play",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "source": "The Verge",
+      "published": "2026-12-31 12:00:00",
+      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intend...",
+      "author": "Justine Calma"
+    },
+    {
+      "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
+      "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
+      "source": "The Verge",
+      "published": "2026-12-31 12:00:00",
+      "summary": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-dri...",
+      "author": "Lawrence Ulrich"
+    },
+    {
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "source": "Ars Technica",
+      "published": "2027-01-01 19:01:50",
+      "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+      "author": "Jacek Krywko"
+    },
+    {
+      "title": "Bacterial debris can reset cells' internal clocks",
+      "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+      "source": "Ars Technica",
+      "published": "2027-01-01 17:01:02",
+      "summary": "Different cells respond differently, and we don't know what mediates the effect.",
+      "author": "Jacek Krywko"
+    },
+    {
+      "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+      "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+      "source": "Ars Technica",
+      "published": "2027-01-01 16:21:15",
+      "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+      "author": "Jennifer Ouellette"
+    },
+    {
+      "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+      "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+      "source": "Ars Technica",
+      "published": "2027-01-01 14:11:07",
+      "summary": "\"I had a vision. I saw gods, wars, and the dark side.\"",
+      "author": "Jennifer Ouellette"
+    },
+    {
+      "title": "Strange prehistoric squid was the chunkiest of its kind",
+      "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+      "source": "Ars Technica",
+      "published": "2027-01-01 13:00:00",
+      "summary": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
+      "author": "Elizabeth Rayne"
+    },
+    {
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "source": "Ars Technica",
+      "published": "2027-01-01 12:00:59",
+      "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "author": "Jeremy Hsu"
+    },
+    {
+      "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+      "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+      "source": "Ars Technica",
+      "published": "2026-12-31 13:00:55",
+      "summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
+      "author": "Jacek Krywko"
+    },
+    {
+      "title": "The best cars Ars Technica drove in 2026",
+      "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+      "source": "Ars Technica",
+      "published": "2026-12-31 12:00:03",
+      "summary": "Here are the vehicles that pushed our buttons this year—in a good way.",
+      "author": "Jonathan M. Gitlin"
+    },
+    {
+      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+      "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+      "source": "Ars Technica",
+      "published": "2026-12-30 21:07:58",
+      "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
+      "author": "Jennifer Ouellette"
+    },
+    {
+      "title": "The Trump Administration doesn't have a science policy; it has four",
+      "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+      "source": "Ars Technica",
+      "published": "2026-12-30 20:12:33",
+      "summary": "The administration's approach to science is even more confused than it needs to be.",
+      "author": "John Timmer"
+    },
+    {
+      "title": "Hyte Y50 Review: A PC Case With Endless Aura",
+      "url": "https://www.wired.com/review/hyte-y50/",
+      "source": "Wired",
+      "published": "2027-01-01 12:00:00",
+      "summary": "Hyte brings its iconic fishbowl design under $100 with many of the top features in tow.",
+      "author": "Jon Martindale"
+    },
+    {
+      "title": "Best Humidifier for Home, Travel & More (2026)",
+      "url": "https://www.wired.com/story/best-humidifiers/",
+      "source": "Wired",
+      "published": "2027-01-01 11:34:00",
+      "summary": "From a quiet-looking bedroom pick to a warm-mist model for cold nights, these are the humidifiers I’d use again.",
+      "author": "Molly Higgins"
+    },
+    {
+      "title": "Best Portable Blenders of 2027: Ninja, Nutribullet",
+      "url": "https://www.wired.com/story/best-portable-blenders-2027/",
+      "source": "Wired",
+      "published": "2027-01-01 11:09:00",
+      "summary": "We tested eight cordless blenders on protein shakes, frozen fruit, and picnic margaritas. Only one turned ice cubes into fluffy snow without a running start.",
+      "author": "Matthew Korfhage"
+    },
+    {
+      "title": "The 17 Best EVs Coming in 2027",
+      "url": "https://www.wired.com/story/best-evs-coming-in-2027/",
+      "source": "Wired",
+      "published": "2027-01-01 10:30:00",
+      "summary": "With a slew of new electrics from Ford, Mercedes, BMW, Slate, BYD, and Xiaomi—among others—arriving this year, EV fans are spoiled for choice. Here are the incoming rides we’re most excited about.",
+      "author": "Jeremy White"
+    },
+    {
+      "title": "How to Start (and Keep) a Healthy Habit (2027)",
+      "url": "https://www.wired.com/story/how-to-start-and-keep-a-healthy-habit/",
+      "source": "Wired",
+      "published": "2027-01-01 10:00:00",
+      "summary": "Whether you want to run a marathon or learn to play the guitar, here’s how to set yourself up for success.",
+      "author": "Scott Gilbertson"
+    },
+    {
+      "title": "50% Off DoorDash Promo Code | January 2027",
+      "url": "https://www.wired.com/story/doordash-promo-code/",
+      "source": "Wired",
+      "published": "2027-01-01 06:00:00",
+      "summary": "Explore today’s top DoorDash promo codes for $25 off your first order, free delivery, and 50% off DashPass for students and select users.",
+      "author": "Molly Higgins"
+    },
+    {
+      "title": "Top Home Depot Promo Codes: 30% Off in January 2027",
+      "url": "https://www.wired.com/story/home-depot-promo-code/",
+      "source": "Wired",
+      "published": "2027-01-01 06:00:00",
+      "summary": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this January.",
+      "author": "Molly Higgins"
+    },
+    {
+      "title": "Peacock Promo Codes: 40% Off January 2027",
+      "url": "https://www.wired.com/story/peacock-promo-code/",
+      "source": "Wired",
+      "published": "2027-01-01 06:00:00",
+      "summary": "Stream your favorite shows for up to $80 off in December 2026, and save on subscription plans with the latest Peacock TV coupons from WIRED.",
+      "author": "Molly Higgins"
+    },
+    {
+      "title": "TurboTax Full Service Coupons This January 2027",
+      "url": "https://www.wired.com/story/turbotax-coupon/",
+      "source": "Wired",
+      "published": "2027-01-01 06:00:00",
+      "summary": "Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.",
+      "author": "Molly Higgins"
+    },
+    {
+      "title": "Disney Plus Discount Codes: 52% Off January 2027",
+      "url": "https://www.wired.com/story/disney-plus-discounts/",
+      "source": "Wired",
+      "published": "2027-01-01 06:00:00",
+      "summary": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
+      "author": "Molly Higgins"
+    },
+    {
+      "title": "Until breathing feels good",
+      "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+      "source": "MIT Technology Review",
+      "published": "2027-01-01 10:00:00",
+      "summary": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter ...",
+      "author": "Rich Larson"
+    },
+    {
+      "title": "How Copenhagen charts a path forward for clean shipping",
+      "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-31 10:00:00",
+      "summary": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scan...",
+      "author": "Amy Nordrum"
+    },
+    {
+      "title": "Job titles of the future: Neural implant trainer",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-30 10:00:00",
+      "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosi...",
+      "author": "Christina Szalinski"
+    },
+    {
+      "title": "Here are the climate highs and lows of 2026",
+      "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-30 10:00:00",
+      "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy pro...",
+      "author": "Casey Crownhart, James Temple"
+    },
+    {
+      "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+      "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-30 10:00:00",
+      "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. J...",
+      "author": "MIT Technology Review"
+    },
+    {
+      "title": "How will we know when we’ve found life beyond Earth?",
+      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-29 10:00:00",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty yea...",
+      "author": "Michael Marshall"
+    },
+    {
+      "title": "Four predictions for cybersecurity in 2027",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-29 10:00:00",
+      "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune....",
+      "author": "Matthew King"
+    },
+    {
+      "title": "This invisible light could make indoor air safer",
+      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-28 10:00:00",
+      "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might...",
+      "author": "Niba"
+    },
+    {
+      "title": "What’s next in space for 2027",
+      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-28 10:00:00",
+      "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a m...",
+      "author": "Jenna Ahart"
+    },
+    {
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-25 10:00:00",
+      "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, an...",
+      "author": "Carrie Arnold"
+    },
+    {
+      "title": "App+1 | 光韵：让 Mac 的多屏亮度更好调节",
+      "url": "https://sspai.com/post/121503",
+      "source": "少数派",
+      "published": "2027-01-02 03:02:27",
+      "summary": "怎么让两块不同的屏幕在日常调节时，观感始终同步？查看全文",
+      "author": "GoodWin"
+    },
+    {
+      "title": "本周看什么 | 最近值得一看的 9 部作品",
+      "url": "https://sspai.com/post/122079",
+      "source": "少数派",
+      "published": "2027-01-01 09:00:00",
+      "summary": "☕️TL;DR近期佳作推荐：[电影]罗摩衍那：传奇崛起、[电影]戴高乐之战：我写下你的名字、[电影]沙丘3、[英剧]少年阿莫的秘密日记、[英剧]万物生灵2026圣诞特别集、[动画]魂环、[纪录片]守护 ...查看全文",
+      "author": "少数派编辑部"
+    },
+    {
+      "title": "新玩意 258｜少数派的编辑们最近买了啥？",
+      "url": "https://sspai.com/post/122084",
+      "source": "少数派",
+      "published": "2026-12-31 10:29:45",
+      "summary": "编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ...查看全文",
+      "author": "少数派编辑部"
+    },
+    {
+      "title": "告别 2026，用这些数据回顾这一年",
+      "url": "https://sspai.com/post/121840",
+      "source": "少数派",
+      "published": "2026-12-31 07:58:46",
+      "summary": "一起来看看你在这些数字载体上留下的痕迹吧。查看全文",
+      "author": "ElijahLee"
+    },
+    {
+      "title": "城市漫游指南：在神户、在山与海之间散步",
+      "url": "https://sspai.com/post/121822",
+      "source": "少数派",
+      "published": "2026-12-31 03:04:55",
+      "summary": "从大阪到神户离开海游馆，我们折回大阪市区。原本的打算很简单，先把路上缺的东西买齐，再动身去神户。大阪站和梅田连成一片，地上地下层层相接，像一副咬合得很好的齿轮，置办些日用品并不费什么力气。东西拎在手里 ...查看全文",
+      "author": "Hermanchannn"
+    },
+    {
+      "title": "派早报：阿里巴巴推出 Qwen 系列新款模型等",
+      "url": "https://sspai.com/post/121983",
+      "source": "少数派",
+      "published": "2026-12-31 00:41:56",
+      "summary": "deepin 27 正式版发布、Pixel 系列将移除 AI 拍摄指导功能等。查看全文",
+      "author": "少数派编辑部"
+    },
+    {
+      "title": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
+      "url": "https://sspai.com/post/121517",
+      "source": "少数派",
+      "published": "2026-12-30 09:00:14",
+      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
+      "author": "一群小羊说"
+    },
+    {
+      "title": "看什么·特别篇 | 为你的 2026 年度最佳颁个奖",
+      "url": "https://sspai.com/post/121770",
+      "source": "少数派",
+      "published": "2026-12-30 07:00:00",
+      "summary": "分享 2026 年让你念念不忘的作品，为你心中的它颁个奖。查看全文",
+      "author": "少数派编辑部"
+    },
+    {
+      "title": "《明日公园·少数派播客》特辑已经上线，欢迎订阅",
+      "url": "https://sspai.com/post/121876",
+      "source": "少数派",
+      "published": "2026-12-30 05:51:14",
+      "summary": "少数派《明日公园》播客特辑目前已经在各主流平台上线，在播客平台搜索「明日公园」即可订阅收听。查看全文",
+      "author": "少数派播客"
+    },
+    {
+      "title": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标",
+      "url": "https://sspai.com/post/121562",
+      "source": "少数派",
+      "published": "2026-12-30 02:13:39",
+      "summary": "你可以像 Vim 一样切换模式后操作操作光标，像 Emacs 一样直接使用组合键快速移动。查看全文",
+      "author": "少数派00382289"
+    },
+    {
+      "title": "AI 系统测试：新场景下的同源技术",
+      "url": "https://www.infoq.cn/article/6lJ1DQD6AAVZlWpoCf6S?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "published": "2027-01-02 11:00:00",
+      "summary": "点击查看原文>",
+      "author": "Ben Linders"
+    },
+    {
+      "title": "Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+      "url": "https://www.infoq.cn/article/gmJL3rYjeTjzGHulm9qf?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "published": "2027-01-02 10:00:00",
+      "summary": "点击查看原文>",
+      "author": "Sergio De Simone"
+    },
+    {
+      "title": "深入解析 Honeycomb 从 Lambda 函数向托管实例的转型",
+      "url": "https://www.infoq.cn/article/kEKqctkW7Yy80g924VkL?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "published": "2027-01-01 12:00:00",
+      "summary": "点击查看原文>",
+      "author": "作者：Matt Saunders"
+    },
+    {
+      "title": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+      "url": "https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "published": "2027-01-01 11:00:00",
+      "summary": "点击查看原文>",
+      "author": "Anthony Alford"
+    },
+    {
+      "title": "Canvas 获得 HTML 的交互能力，Web 开发者却要面对新的隐私争议",
+      "url": "https://www.infoq.cn/article/rNK4ApVQHQLyYTqiZ7Pq?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "published": "2027-01-01 10:00:00",
+      "summary": "点击查看原文>",
+      "author": "作者：Daniel Curtis"
+    },
+    {
+      "title": "2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！",
+      "url": "https://www.infoq.cn/article/vNw7VdFXOToJl4x4F4GP?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "published": "2027-01-01 00:12:00",
+      "summary": "点击查看原文>",
+      "author": "林绮蓓"
+    },
+    {
+      "title": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
+      "url": "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "published": "2026-12-31 22:53:46",
+      "summary": "点击查看原文>",
+      "author": "林绮蓓"
+    },
+    {
+      "title": "一觉醒来被 CTO 灵魂拷问：Jira 创始人亲测无人软件工厂，揭秘行业烧掉十万美元 Token 却全盘搞砸的真相",
+      "url": "https://www.infoq.cn/article/dvlBk8Ef92u5bF5A4eAR?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "published": "2026-12-31 22:44:34",
+      "summary": "点击查看原文>",
+      "author": "林绮蓓"
+    },
+    {
+      "title": "微软给 10 亿人推了个用 Claude 一周 vibe 出来的 Win11 内置应用",
+      "url": "https://www.infoq.cn/article/woy6ADjyrJWsIpXw2T9X?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "published": "2026-12-31 19:18:43",
+      "summary": "点击查看原文>",
+      "author": "Tina"
+    },
+    {
+      "title": "Coding Agent 跨界杀疯了：OpenAI 华人研究员用一行代码攻克灵巧手转笔难题",
+      "url": "https://www.infoq.cn/article/5MHtytkAWgEo4byTUXF3?utm_source=rss&utm_medium=article",
+      "source": "InfoQ",
+      "published": "2026-12-31 19:18:24",
+      "summary": "点击查看原文>",
+      "author": "Tina"
+    }
+  ]
+}
